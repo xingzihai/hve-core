@@ -12,6 +12,35 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 > **Note:** This file is automatically maintained by [release-please](https://github.com/googleapis/release-please). Do not edit manually.
 
+## [3.4.0](https://github.com/microsoft/hve-core/compare/hve-core-v3.3.27...hve-core-v3.4.0) (2026-04-01)
+
+
+### ✨ Features
+
+* **agents:** add standards code review agent and full review orchestrator ([#1174](https://github.com/microsoft/hve-core/issues/1174)) ([3959766](https://github.com/microsoft/hve-core/commit/39597662af12451a2b258d992499c6fc13f2f62a))
+* **scripts:** consolidate package-lock.json version sync into Update-VersionFiles.ps1 ([#1240](https://github.com/microsoft/hve-core/issues/1240)) ([8ed2669](https://github.com/microsoft/hve-core/commit/8ed26697a7c0e7edf1c30e7e7c2b314ae7748aa8))
+* **workflows:** add agentic workflows for automated issue triage, implementation, PR review, dependency review, and doc-staleness detection ([#1219](https://github.com/microsoft/hve-core/issues/1219)) ([b348b68](https://github.com/microsoft/hve-core/commit/b348b68f9f1bece6078b4098201062b442307c3d))
+
+
+### 🐛 Bug Fixes
+
+* **agents:** replace invalid bare tool names with official tool identifiers ([#1198](https://github.com/microsoft/hve-core/issues/1198)) ([b88fa35](https://github.com/microsoft/hve-core/commit/b88fa35468dbdefed4be2f76c105edfbee031c45))
+* **build:** pin happy-dom and serialize-javascript to resolve Dependabot vulnerabilities ([#1253](https://github.com/microsoft/hve-core/issues/1253)) ([698da30](https://github.com/microsoft/hve-core/commit/698da300330c0e0888d196e5b0fb26a6c110eac9))
+* disable MCP servers by default to prevent token limit errors ([#1144](https://github.com/microsoft/hve-core/issues/1144)) ([04151c2](https://github.com/microsoft/hve-core/commit/04151c2cc3d1ae20f3132dc0bc719a7163837ba4))
+* **docs:** fix broken links and remove orphaned reference in code review docs ([#1257](https://github.com/microsoft/hve-core/issues/1257)) ([f4797fe](https://github.com/microsoft/hve-core/commit/f4797fe4e2e4d74507b0119e883c73e129e902c9))
+* **docs:** remove Mermaid diagram and add missing collection cards ([#1247](https://github.com/microsoft/hve-core/issues/1247)) ([b3f73e2](https://github.com/microsoft/hve-core/commit/b3f73e24548d84feb006f84aff21c99d5eef712c))
+* **scripts:** exclude Python env dirs from skill validation warnings ([#1255](https://github.com/microsoft/hve-core/issues/1255)) ([13168c3](https://github.com/microsoft/hve-core/commit/13168c36282a7d21dd3694ef8bf3d781640a4a1b))
+
+
+### 📚 Documentation
+
+* **docs:** CLI getting-started: clarify plugin install commands as alternatives (-all vs base) ([#1251](https://github.com/microsoft/hve-core/issues/1251)) ([1c6648f](https://github.com/microsoft/hve-core/commit/1c6648f650e54e7b1658f5468f80011f2edf3175))
+
+
+### 🔧 Maintenance
+
+* **deps-dev:** bump happy-dom from 20.8.8 to 20.8.9 in /docs/docusaurus ([#1237](https://github.com/microsoft/hve-core/issues/1237)) ([0634790](https://github.com/microsoft/hve-core/commit/0634790f765c52069c80f39f3470fee827f4a847))
+
 ## [3.2.2](https://github.com/microsoft/hve-core/compare/hve-core-v3.2.1...hve-core-v3.2.2) (2026-03-23)
 
 
